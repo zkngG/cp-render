@@ -1,0 +1,91 @@
+# CIENCIA PROHIBIDA: render paralelo no GitHub Actions.
+# Este arquivo vai em .github/workflows/render.yml do repositório de render (privado), não na pasta do canal.
+# scripts/render/enviar_render.sh copia o projeto HyperFrames do episódio (sem o áudio) para uma branch render/EPxxx
+# e o push dispara este workflow: um job por bloco, todos ao mesmo tempo, e um job final que junta os blocos sem perda.
+# O áudio completo é aplicado no PC (scripts/render/baixar_render.sh), uma vez só, como no render local.
+name: render
+
+on:
+  push:
+    branches: ["render/**"]
+  workflow_dispatch:
+    inputs:
+      bloco_s:
+        description: "Duração de cada bloco em segundos"
+        default: "60"
+
+env:
+  HYPERFRAMES: hyperframes@0.9.107  # mesma versão fixada no package.json do episódio; mude as duas juntas
+  BLOCO_S: ${{ inputs.bloco_s || '60' }}
+
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      blocos: ${{ steps.p.outputs.blocos }}
+      episodio: ${{ steps.p.outputs.episodio }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, math, os, re
+          html = open("video/index.html", encoding="utf-8").read()
+          root = re.search(r'data-composition-id="main"[^>]*?data-duration="([\d.]+)"', html)
+          dur = float(root.group(1))
+          b = float(os.environ["BLOCO_S"])
+          blocos = [{"i": i, "s": round(i * b, 3), "e": round(min(dur, (i + 1) * b), 3)} for i in range(math.ceil(dur / b))]
+          print("blocos=" + json.dumps(blocos))
+          print("episodio=" + open("EPISODIO").read().strip())
+          EOF
+
+  bloco:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        bloco: ${{ fromJson(needs.plano.outputs.blocos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: FFmpeg e Chrome
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npx --yes "$HYPERFRAMES" browser ensure
+      - name: Render do bloco ${{ matrix.bloco.i }} (${{ matrix.bloco.s }}s a ${{ matrix.bloco.e }}s)
+        working-directory: video
+        run: |
+          n=$(printf %03d ${{ matrix.bloco.i }})
+          npx --yes "$HYPERFRAMES" render --start ${{ matrix.bloco.s }} --end ${{ matrix.bloco.e }} \
+            --workers auto -o "../b$n.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bloco-${{ matrix.bloco.i }}
+          path: b*.mp4
+          retention-days: 3
+
+  juntar:
+    needs: [plano, bloco]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bloco-*
+          merge-multiple: true
+      - name: Concat sem perda (só vídeo)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          ls b*.mp4 | sort | sed "s/.*/file '&'/" > lista.txt
+          ffmpeg -hide_banner -loglevel error -f concat -safe 0 -i lista.txt -map 0:v:0 -c copy -movflags +faststart \
+            "${{ needs.plano.outputs.episodio }}_video.mp4"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "${{ needs.plano.outputs.episodio }}_video.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-final
+          path: "*_video.mp4"
+          retention-days: 7
