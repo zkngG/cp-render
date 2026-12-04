@@ -1,0 +1,34 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #0f1216; overflow: hidden; }
+    #s010-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.45) 100%); }
+    #s010-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s010-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s010-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s010-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s010-cam { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s010" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s010-w" class="abs" style="inset:0">
+    <div class="abs" id="s010-cam" style="inset:0;"><img src="assets/img/mapa_1492263e.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><path id="s010-r0" d="M1254.9,422.7 Q976.3,465.3 697.7,708.5" fill="none" stroke="#ecebe6" stroke-width="4" stroke-dasharray="720" stroke-dashoffset="720" stroke-linecap="round"/><g id="s010-p0" opacity="0"><circle cx="1254.9" cy="422.7" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="1280.9" y="436.7" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Nueva York</text></g><g id="s010-p1" opacity="0"><circle cx="697.7" cy="708.5" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="723.7" y="722.5" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Frederick</text></g></svg><div class="abs chiado"></div></div>
+    <div id="s010-vig"></div>
+    
+    </div>
+    <div id="s010-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.360;
+    tl.fromTo("#s010-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s010-cam", { scale: 1.0, x: 0, y: -0 }, { scale: 1.1, x: 11, y: -4, duration: D, ease: "sine.inOut" }, 0);
+    tl.to("#s010-r0", { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 0.80);
+    tl.fromTo("#s010-p0", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 0.30);
+    tl.fromTo("#s010-p1", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 2.62);
+    tl.to("#s010-p0 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 2.62);
+    window.__timelines["s010"] = tl;
+  </script>
+</template>

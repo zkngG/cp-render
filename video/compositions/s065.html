@@ -1,0 +1,38 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #1c2127; overflow: hidden; }
+    #s065-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.35) 100%); }
+    #s065-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s065-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s065-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s065-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s065-cam { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s065" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s065-w" class="abs" style="inset:0">
+    <div class="abs" id="s065-luz" style="inset:0;background:radial-gradient(ellipse 70% 80% at 50% 45%, rgba(214,224,232,0.30), rgba(0,0,0,0) 72%);"></div><div class="abs" id="s065-cam" style="left:574px;top:40px;width:773px;height:1000px;"><div class="abs" style="inset:-26px;background:#e4e3dd;box-shadow:0 40px 100px rgba(0,0,0,0.55);"></div><img src="assets/img/p081_d_67169909.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><div class="abs mk0" style="left:51.565%;top:27.038999999999998%;width:25.907999999999998%;height:0.34%;background:#b3242c;transform-origin:0 50%;"></div><div class="abs mk1" style="left:31.912999999999997%;top:34.435%;width:18.58%;height:2.248%;border:5px solid #b3242c;transform-origin:0 50%;"></div></div>
+    <div id="s065-vig"></div>
+    <div class="rot" id="s065-rot" style="font-size:52px;color:#ecebe6;text-shadow:0 2px 26px rgba(15,18,22,0.9), 0 0 2px rgba(15,18,22,0.6);background: rgba(15,18,22,0.92); padding-top: 14px; padding-bottom: 18px; padding-right: 30px;padding-left: 30px;">Harold Abramson</div>
+    </div>
+    <div id="s065-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 12.680;
+    tl.fromTo("#s065-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.set("#s065-cam", {"x": 0, "y": 347, "scale": 1.24, "rotation": -1.0}, 0);
+    tl.to("#s065-cam", { ...{"x": -337, "y": 714, "scale": 3.0, "rotation": -0.4}, duration: 2.08, ease: "sine.inOut" }, 0.00);
+    tl.to("#s065-cam", { ...{"x": 204, "y": 437, "scale": 3.0, "rotation": -0.4}, duration: 6.40, ease: "sine.inOut" }, 2.08);
+    tl.to("#s065-cam", { ...{"x": 192, "y": 437, "scale": 3.105, "rotation": -0.4}, duration: 4.20, ease: "sine.inOut" }, 8.48);
+    tl.fromTo("#s065-w .mk0", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power2.inOut", stagger: 0.35 }, 2.78);
+    tl.to("#s065-w .mk0", { opacity: 0, duration: 0.4 }, 8.83);
+    tl.fromTo("#s065-w .mk1", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power2.inOut", stagger: 0.35 }, 9.18);
+    tl.fromTo("#s065-rot", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.40);
+    tl.to("#s065-rot", { opacity: 0, duration: 0.5 }, 2.80);
+    window.__timelines["s065"] = tl;
+  </script>
+</template>
