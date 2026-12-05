@@ -1,0 +1,36 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2a3036; overflow: hidden; }
+    #s069-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.42) 100%); }
+    #s069-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s069-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s069-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s069-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    
+  </style>
+  <div id="root" data-composition-id="s069" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s069-w" class="abs" style="inset:0">
+    <div class="abs" id="s069-cam" style="inset:0;transform-origin:896px 540px;"><img src="assets/img/topo_a76c664a.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><g id="s069-hw" opacity="0"><rect x="544" y="151" width="688" height="758" fill="#f4f3ef" fill-opacity="0.25" stroke="#16181b" stroke-width="8"/><text x="568" y="221" font-family="Libre Baskerville" font-weight="700" font-size="56" fill="#16181b" style="paint-order:stroke;stroke:#f4f3ef;stroke-width:10px">HOW</text></g><path id="s069-s0" d="M518 909 L589 151" stroke="#b3242c" stroke-width="10" fill="none" stroke-dasharray="761" stroke-dashoffset="761"/><path id="s069-s1" d="M1232 909 L1232 151" stroke="#b3242c" stroke-width="10" fill="none" stroke-dasharray="758" stroke-dashoffset="758"/><path id="s069-s2" d="M544 151 L1232 151" stroke="#b3242c" stroke-width="10" fill="none" stroke-dasharray="688" stroke-dashoffset="688"/><path id="s069-s3" d="M518 909 L1232 909" stroke="#b3242c" stroke-width="10" fill="none" stroke-dasharray="714" stroke-dashoffset="714"/></svg></div><div class="abs chiado" style="opacity:0.12"></div>
+    <div id="s069-vig"></div>
+    
+    </div>
+    <div id="s069-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.220;
+    tl.fromTo("#s069-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.set("#s069-cam", {"scale": 1.0, "x": 0, "y": 0}, 0);
+    tl.to("#s069-cam", { ...{"scale": 1.05, "x": 0, "y": -6}, duration: 6.22, ease: "sine.inOut" }, 0.00);
+    tl.fromTo("#s069-hw", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.10);
+    tl.fromTo("#s069-s0", { strokeDashoffset: 761 }, { strokeDashoffset: 0, duration: 0.70, ease: "power2.inOut" }, 1.88);
+    tl.fromTo("#s069-s1", { strokeDashoffset: 758 }, { strokeDashoffset: 0, duration: 0.70, ease: "power2.inOut" }, 2.76);
+    tl.fromTo("#s069-s2", { strokeDashoffset: 688 }, { strokeDashoffset: 0, duration: 0.70, ease: "power2.inOut" }, 4.18);
+    tl.fromTo("#s069-s3", { strokeDashoffset: 714 }, { strokeDashoffset: 0, duration: 0.70, ease: "power2.inOut" }, 5.36);
+    window.__timelines["s069"] = tl;
+  </script>
+</template>

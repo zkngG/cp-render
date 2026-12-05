@@ -1,0 +1,55 @@
+# Créditos das imagens · EP004_san_luis
+
+Imagens de arquivo usadas nas cenas deste episódio, com autor, fonte e licença.
+
+- File:Pruitt-Igoe 1968March03.jpg · USGS · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/0/09/Pruitt-Igoe_1968March03.jpg
+- File:Pruitt-igoeUSGS02.jpg · United States Geological Survey · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/b/b9/Pruitt-igoeUSGS02.jpg
+- File:Pruitt-igoe collapse-series.jpg · U.S. Department of Housing and Urban Development · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/9/98/Pruitt-igoe_collapse-series.jpg
+- File:Pruitt-Igoe-collapses.jpg · U.S. Department of Housing and Urban Development Office of Policy Development an · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/1/1b/Pruitt-Igoe-collapses.jpg
+- File:Pruitt-Igoe-vandalized-windows.jpg ·  · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/7/7f/Pruitt-Igoe-vandalized-windows.jpg
+- File:Pruitt-Igoe-corridor-actual.jpg ·  · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/6/61/Pruitt-Igoe-corridor-actual.jpg
+- File:Pruitt-Igoe-overview.jpg ·  · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/6/6f/Pruitt-Igoe-overview.jpg
+- File:Captain Wendell O. Pruitt of the 301st FS with his P-51 "Alice-Jo".jpg · United States Army Air Forces · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/6/64/Captain_Wendell_O._Pruitt_of_the_301st_FS_with_his_P-51_%22Alice-Jo%22.jpg
+- File:Wendell O. Pruitt in the cockpit of his Mustang.jpg · United States Army Air Forces · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/e/eb/Wendell_O._Pruitt_in_the_cockpit_of_his_Mustang.jpg
+- File:B-w-scientists.jpg · USG · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/7/7c/B-w-scientists.jpg
+- File:Minoru Yamasaki, Troy, Michigan.jpg · Balthazar Korab · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/e/ea/Minoru_Yamasaki%2C_Troy%2C_Michigan.jpg
+- File:Tuskegee airmen 2.jpg · Toni Frissell · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/8/86/Tuskegee_airmen_2.jpg
+- File:North American AT-6A TU76 Tuskegee Army Airfield AL.jpg · United States Army Air Forces · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/1/15/North_American_AT-6A_TU76_Tuskegee_Army_Airfield_AL.jpg
+- File:Franklin D. Roosevelt - NARA - 535943.jpg · Unknown authorUnknown author or not provided · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/f/fc/Franklin_D._Roosevelt_-_NARA_-_535943.jpg
+- File:St. Louis City Hall 2015.jpg · Lightmetro · Wikimedia Commons · CC BY-SA 4.0 · https://upload.wikimedia.org/wikipedia/commons/7/7b/St._Louis_City_Hall_2015.jpg
+- File:WSR-57 antenna.jpg · NOAA Photo Library; Archival Photograph by Mr. Steve Nicklas, NOS, NGS · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/8/89/WSR-57_antenna.jpg
+- File:February 1964 Arch Construction (6884102776).jpg · Jefferson National Expansion Memorial, NPS from St. Louis, MO, USA · Wikimedia Commons · CC BY 2.0 · https://upload.wikimedia.org/wikipedia/commons/1/12/February_1964_Arch_Construction_%286884102776%29.jpg
+- File:National Academy of Sciences, Washington, D.C. 03 - 2012.JPG · Another Believer · Wikimedia Commons · CC BY-SA 3.0 · https://upload.wikimedia.org/wikipedia/commons/a/a0/National_Academy_of_Sciences%2C_Washington%2C_D.C._03_-_2012.JPG
+- File:John's Bar, Minneapolis, 1953.jpg · Michael Donovan · Wikimedia Commons · CC BY-SA 2.0 · https://upload.wikimedia.org/wikipedia/commons/d/d6/John%27s_Bar%2C_Minneapolis%2C_1953.jpg
+- File:Photography by Victor Albert Grigas (1919-2017)00004 Corpus Christi (36884841883).jpg · Victor Grigas · Wikimedia Commons · CC BY-SA 2.0 · https://upload.wikimedia.org/wikipedia/commons/5/50/Photography_by_Victor_Albert_Grigas_%281919-2017%2900004_Corpus_Christi_%2836884841883%29.jpg
+- File:Ted Kennedy, official photo portrait crop.jpg · Ted_Kennedy,_official_photo_portrait.jpg: United States Senate
+derivative work:  · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/3/36/Ted_Kennedy%2C_official_photo_portrait_crop.jpg
+- File:Claire McCaskill, Official portrait, 112th Congress.jpg · U.S. Senate Photographic Studio-John Klemmer · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/9/97/Claire_McCaskill%2C_Official_portrait%2C_112th_Congress.jpg
+- File:Roy Blunt, Official Portrait, 112th Congress.jpg · United States Senate · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/2/20/Roy_Blunt%2C_Official_Portrait%2C_112th_Congress.jpg
+- File:Josh Hawley, official portrait, 116th congress.jpg · Rebecca Hammel · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/3/31/Josh_Hawley%2C_official_portrait%2C_116th_congress.jpg
+- File:Cori Bush 117th U.S Congress.jpg · House Creative Committee · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/2/21/Cori_Bush_117th_U.S_Congress.jpg
+- File:Pentagon aerial 8a6cebe87b85fdcc9796dcff6146d6d8.jpg · unknown · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/3/37/Pentagon_aerial_8a6cebe87b85fdcc9796dcff6146d6d8.jpg
+- File:IGOE, WILLIAM L. REP. FROM MISSOURI, 1913-1921 LCCN2016865079.jpg · Harris &amp; Ewing, photographer · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/1/13/IGOE%2C_WILLIAM_L._REP._FROM_MISSOURI%2C_1913-1921_LCCN2016865079.jpg
+- File:Forest Park Panorama.jpg · Teeks99 · Wikimedia Commons · CC BY-SA 4.0 · https://upload.wikimedia.org/wikipedia/commons/4/4f/Forest_Park_Panorama.jpg
+- File:Freezing Down, Stevedores along the riverfront in Saint Louis, Missouri, January 1939. - Flickr - polkbritton.jpg · Britt Fuller from Tallahassee, United States of America · Wikimedia Commons · Public domain · https://upload.wikimedia.org/wikipedia/commons/3/3a/Freezing_Down%2C_Stevedores_along_the_riverfront_in_Saint_Louis%2C_Missouri%2C_January_1939._-_Flickr_-_polkbritton.jpg
+- Topográfico USGS 1:24.000 Granite City IL-MO, 1954 (cobre Pruitt-Igoe, zona How e centro) · U.S. Geological Survey · USGS TNM / topoView · Public domain (USGS) · https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/
+- Topográfico USGS 1:24.000 Clayton MO, 1954 (Forest Park) · U.S. Geological Survey · USGS TNM / topoView · Public domain (USGS) · https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/
+- Topográfico USGS 1:24.000 Cahokia IL-MO, 1954 (Grand e Gravois) · U.S. Geological Survey · USGS TNM / topoView · Public domain (USGS) · https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/
+- Topográfico USGS 1:24.000 Webster Groves MO, 1954 (quadrante sudoeste do mosaico) · U.S. Geological Survey · USGS TNM / topoView · Public domain (USGS) · https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/
+- Topográfico USGS 1:250.000 St. Louis, 1949 (vista regional) · U.S. Geological Survey · USGS TNM / topoView · Public domain (USGS) · https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/
+- Anexo E: 'zinc cadmium sulfide (Zn CdS)' como partícula fluorescente mais usada · U.S. Senate · Internet Archive · Public domain (U.S. Government) · https://archive.org/details/biologicaltestin00unit
+- TABLE 3 'Field testing — non-biological simulants/air diffusion — involving public domain'; St. Louis 1953 · U.S. Senate · Internet Archive · Public domain (U.S. Government) · https://archive.org/details/biologicaltestin00unit
+- Continuação da Table 3: St. Louis May–Sep 1963, Apr–Oct 1964, Mar 1965 · U.S. Senate · Internet Archive · Public domain (U.S. Government) · https://archive.org/details/biologicaltestin00unit
+- Abertura do senador Schweiker (23/05/1977): 'never again used… as Guinea pigs' · U.S. Senate · Internet Archive · Public domain (U.S. Government) · https://archive.org/details/biologicaltestin00unit
+- Depoimento: consentimento informado não foi considerado nos testes ao ar livre · U.S. Senate · Internet Archive · Public domain (U.S. Government) · https://archive.org/details/biologicaltestin00unit
+- Slums. Saint Louis, Missouri (mar. 1936) — casas velhas, terreno baldio · Arthur Rothstein (FSA) · Library of Congress · Public domain (FSA/OWI: no known restrictions) · https://www.loc.gov/pictures/item/2017759662/
+- Children's playground. Saint Louis (mar. 1936) — menino numa poça entre casas de tijolo · Arthur Rothstein (FSA) · Library of Congress · Public domain (FSA/OWI: no known restrictions) · https://www.loc.gov/pictures/item/2017759664/
+- Children's playground. Saint Louis (mar. 1936) — quintal com latrina 'TOILET' e crianças · Arthur Rothstein (FSA) · Library of Congress · Public domain (FSA/OWI: no known restrictions) · https://www.loc.gov/pictures/item/2017759663/
+- A hobo 'jungle' along riverfront. Saint Louis (mar. 1936) — reserva · Arthur Rothstein (FSA) · Library of Congress · Public domain (FSA/OWI: no known restrictions) · https://www.loc.gov/pictures/item/2017759657/
+- Moscow (CIA, 1957), 1:35.000 — LCCN 79693328 · U.S. Central Intelligence Agency · Library of Congress · Public domain (U.S. Government) · https://www.loc.gov/item/79693328/
+- Terreno do antigo Pruitt-Igoe, 17 mar. 2019 · Paul Sableman · Flickr · CC BY 2.0 · https://www.flickr.com/photos/pasa/33676628168/
+- Terreno do antigo Pruitt-Igoe, 17 mar. 2019 · Paul Sableman · Flickr · CC BY 2.0 · https://www.flickr.com/photos/pasa/46637635635/
+- Terreno do antigo Pruitt-Igoe, 17 mar. 2019 · Paul Sableman · Flickr · CC BY 2.0 · https://www.flickr.com/photos/pasa/47500561412/
+- Terreno do antigo Pruitt-Igoe, 17 mar. 2019 · Paul Sableman · Flickr · CC BY 2.0 · https://www.flickr.com/photos/pasa/47500562412/
+- Terreno do antigo Pruitt-Igoe, 17 mar. 2019 · Paul Sableman · Flickr · CC BY 2.0 · https://www.flickr.com/photos/pasa/47553467521/
+- Terreno do antigo Pruitt-Igoe, 17 mar. 2019 · Paul Sableman · Flickr · CC BY 2.0 · https://www.flickr.com/photos/pasa/47553467801/

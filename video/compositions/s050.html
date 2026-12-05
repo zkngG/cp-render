@@ -1,0 +1,34 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2b3139; overflow: hidden; }
+    #s050-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s050-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s050-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s050-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s050-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s050-cam, #s050-camb { transform-origin: 50% 45%; }
+  </style>
+  <div id="root" data-composition-id="s050" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s050-w" class="abs" style="inset:0">
+    <div class="abs" id="s050-mesa" style="inset:-80px;background:#2b3139;background-image:radial-gradient(ellipse 65% 70% at 46% 42%, rgba(222,230,236,0.34), rgba(0,0,0,0) 70%);"><div class="abs chiado"></div></div><div class="abs" id="s050-camb" style="inset:0"><div class="abs" id="s050-cam" style="inset:0"><div class="abs" id="s050-f" style="left:320px;top:280px;width:1280px;padding:64px 80px 80px 80px;background:#e4e3dd;box-shadow:0 30px 70px rgba(0,0,0,0.5);transform:rotate(-1.6deg);"><div class="abs chiado" style="opacity:0.10"></div><div style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:700;font-size:38px;color:#2f353b;border-bottom:3px solid rgba(40,46,52,0.35);padding-bottom:18px;margin-bottom:26px;">Behavior of Aerosol Clouds within Cities</div><div id="s050-ln0" style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:400;font-size:48px;line-height:1.42;color:#16181b;margin-bottom:6px;">...</div><div id="s050-ln1" style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:400;font-size:48px;line-height:1.42;color:#16181b;margin-bottom:6px;"><span id="s050-s" style="position:relative;display:inline-block;">St. Louis<span class="mk" style="position:absolute;left:-10px;right:-10px;top:-4px;bottom:-6px;border:5px solid #b3242c;opacity:0"></span></span>, Winnipeg, and Minneapolis</div><div id="s050-ln2" style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:400;font-size:48px;line-height:1.42;color:#16181b;margin-bottom:6px;">as the best choices, in that order.</div></div></div></div>
+    <div id="s050-vig"></div>
+    
+    </div>
+    <div id="s050-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.100;
+    tl.fromTo("#s050-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s050-camb", { scale: 1.0, x: 0, y: 0 }, { scale: 1.08, x: 20, y: -10, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s050-mesa", { x: 0 }, { x: -30, duration: D, ease: "none" }, 0);
+    tl.fromTo("#s050-s .mk", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power2.out" }, 2.18);
+    tl.fromTo("#s050-ln1", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.35, ease: "steps(30)" }, 0.30);
+    
+    window.__timelines["s050"] = tl;
+  </script>
+</template>

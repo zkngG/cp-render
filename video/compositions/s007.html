@@ -1,0 +1,33 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #343b43; overflow: hidden; }
+    #s007-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s007-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s007-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s007-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s007-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s007-cam, #s007-camb { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s007" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s007-w" class="abs" style="inset:0">
+    <div class="abs" id="s007-mesa" style="inset:-80px;background:#343b43;background-image:radial-gradient(ellipse 65% 70% at 46% 40%, rgba(222,230,236,0.34), rgba(0,0,0,0) 70%);"><div class="abs chiado"></div></div><div class="abs" id="s007-camb" style="inset:0"><div class="abs" id="s007-cam" style="inset:0"><div class="abs" id="s007-f" style="left:420px;top:250px;width:1080px;min-height:500px;padding:44px 360px 70px 60px;background:#e4e3dd;box-shadow:0 26px 60px rgba(0,0,0,0.45);transform:rotate(-1.6deg);"><div style="font-family:'Libre Baskerville',serif;font-weight:700;font-size:40px;color:#2f353b;margin-bottom:18px;">Doris Spates</div><div style="display:flex;gap:22px;align-items:baseline;border-bottom:2px solid rgba(40,46,52,0.22);padding:16px 0;"><span style="font-family:'Source Sans 3';font-size:34px;color:#5f666d;min-width:190px;">Nacida</span><span id="s007-f-v0" style="font-family:'Source Sans 3';font-size:42px;color:#16181b;font-weight:500;">1955</span></div><div style="display:flex;gap:22px;align-items:baseline;border-bottom:2px solid rgba(40,46,52,0.22);padding:16px 0;"><span style="font-family:'Source Sans 3';font-size:34px;color:#5f666d;min-width:190px;">Lugar</span><span id="s007-f-v1" style="font-family:'Source Sans 3';font-size:42px;color:#16181b;font-weight:500;">San Luis, Misuri</span></div><div style="position:absolute;right:56px;top:96px;"><svg width="260" height="330" viewBox="0 0 260 330"><defs><clipPath id="ov260330mujer"><ellipse cx="130.0" cy="165.0" rx="124.0" ry="159.0"/></clipPath></defs><g clip-path="url(#ov260330mujer)"><rect width="260" height="330" fill="#c9cbc8"/><g fill="#2b2f34"><path d="M70.2 204.6 C52.0 66.0 208.0 66.0 189.79999999999998 204.6 Z"/><ellipse cx="130.0" cy="132.0" rx="39.0" ry="52.800000000000004"/><path d="M26.0 330 C31.2 217.8 228.8 217.8 234.0 330 Z"/></g></g><ellipse cx="130.0" cy="165.0" rx="124.0" ry="159.0" fill="none" stroke="#5f666d" stroke-width="5"/></svg></div></div></div></div>
+    <div id="s007-vig"></div>
+    
+    </div>
+    <div id="s007-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.400;
+    tl.fromTo("#s007-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s007-camb", { scale: 1.1, x: -40, y: 20 }, { scale: 1.02, x: 0, y: 0, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s007-mesa", { x: 0 }, { x: -30, duration: D, ease: "none" }, 0);
+    tl.fromTo("#s007-f-v0", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.18, ease: "steps(4)" }, 0.50);
+    tl.fromTo("#s007-f-v1", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.72, ease: "steps(16)" }, 1.20);
+    window.__timelines["s007"] = tl;
+  </script>
+</template>

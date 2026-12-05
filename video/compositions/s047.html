@@ -1,0 +1,38 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #252b32; overflow: hidden; }
+    #s047-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s047-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s047-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s047-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s047-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s047-cam { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s047" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s047-w" class="abs" style="inset:0">
+    <div class="abs" id="s047-fondo" style="inset:-60px;background:#252b32;"><div class="abs chiado"></div></div><div class="abs" id="s047-cam" style="left:383px;top:50px;width:1155px;height:980px;"><div class="abs" style="inset:-22px;background:#e4e3dd;box-shadow:0 40px 90px rgba(0,0,0,0.5);"></div><img src="assets/img/cia_moscou_1957_c7e750b4.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+    <div id="s047-vig"></div>
+    <div class="banda"></div><div class="rot" id="s047-rot" style="font-size:48px;color:#ecebe6;text-shadow:0 2px 26px rgba(15,18,22,0.9), 0 0 2px rgba(15,18,22,0.6);">Moscú · Leningrado</div>
+    </div>
+    <div id="s047-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 8.620;
+    tl.fromTo("#s047-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.set("#s047-cam", {"scale": 1.0, "x": 0, "y": 0}, 0);
+    tl.to("#s047-cam", { ...{"scale": 1.12, "x": -20, "y": 0}, duration: 4.00, ease: "sine.inOut" }, 0.00);
+    tl.to("#s047-cam", { ...{"scale": 1.3, "x": -40, "y": -20}, duration: 4.20, ease: "sine.inOut" }, 4.00);
+    tl.to("#s047-cam", { ...{"scale": 1.3455, "x": -52, "y": -20}, duration: 0.42, ease: "sine.inOut" }, 8.20);
+    tl.fromTo("#s047-fondo", { x: 30, scale: 1.0 }, { x: -30, scale: 1.04, duration: D, ease: "none" }, 0);
+    tl.fromTo("#s047-rot", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 7.82);
+    tl.fromTo("#s047-w .banda", { opacity: 0 }, { opacity: 1, duration: 0.7 }, 7.82);
+    tl.to("#s047-rot", { opacity: 0, duration: 0.5 }, 10.42);
+    tl.to("#s047-w .banda", { opacity: 0, duration: 0.5 }, 10.42);
+    window.__timelines["s047"] = tl;
+  </script>
+</template>

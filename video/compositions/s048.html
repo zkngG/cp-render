@@ -1,0 +1,45 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #0f1216; overflow: hidden; }
+    #s048-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.45) 100%); }
+    #s048-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s048-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s048-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s048-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s048-cam { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s048" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s048-w" class="abs" style="inset:0">
+    <div class="abs" id="s048-cam" style="inset:0;"><img src="assets/img/mapa_ba2c7cdf.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><g id="s048-p0" opacity="0"><circle cx="717.5" cy="900.3" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="743.5" y="914.3" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Oklahoma City</text></g><g id="s048-p1" opacity="0"><circle cx="826.9" cy="716.8" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="800.9" y="730.8" text-anchor="end" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Kansas City</text></g><g id="s048-p2" opacity="0"><circle cx="776.3" cy="607.7" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="802.3" y="621.7" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Omaha</text></g><g id="s048-p3" opacity="0"><circle cx="1201.4" cy="716.8" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="1227.4" y="730.8" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Cincinnati</text></g><g id="s048-p4" opacity="0"><circle cx="989.8" cy="740.6" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="1015.8" y="754.6" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">San Luis</text></g><g id="s048-p5" opacity="0"><circle cx="1085.3" cy="576.4" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="1111.3" y="590.4" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Chicago</text></g><g id="s048-p6" opacity="0"><circle cx="875.6" cy="419.7" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="901.6" y="433.7" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Mineápolis</text></g><g id="s048-p7" opacity="0"><circle cx="731.6" cy="171.2" r="11" fill="#b3242c" stroke="#ecebe6" stroke-width="3" class="pt"/><text x="757.6" y="185.2" text-anchor="start" font-family="Libre Baskerville" font-weight="700" font-size="40" fill="#ecebe6" style="paint-order:stroke;stroke:#0f1216;stroke-width:8px;stroke-linejoin:round">Winnipeg</text></g></svg><div class="abs chiado"></div></div>
+    <div id="s048-vig"></div>
+    
+    </div>
+    <div id="s048-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 10.400;
+    tl.fromTo("#s048-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s048-cam", { scale: 1.0, x: 0, y: 0 }, { scale: 1.05, x: 0, y: 0, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s048-p0", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 1.96);
+    tl.fromTo("#s048-p1", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 3.22);
+    tl.to("#s048-p0 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 3.22);
+    tl.fromTo("#s048-p2", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 4.32);
+    tl.to("#s048-p1 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 4.32);
+    tl.fromTo("#s048-p3", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 4.98);
+    tl.to("#s048-p2 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 4.98);
+    tl.fromTo("#s048-p4", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 5.96);
+    tl.to("#s048-p3 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 5.96);
+    tl.fromTo("#s048-p5", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 6.84);
+    tl.to("#s048-p4 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 6.84);
+    tl.fromTo("#s048-p6", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 7.70);
+    tl.to("#s048-p5 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 7.70);
+    tl.fromTo("#s048-p7", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 8.88);
+    tl.to("#s048-p6 .pt", { attr: { fill: "#ecebe6" }, duration: 0.3 }, 8.88);
+    window.__timelines["s048"] = tl;
+  </script>
+</template>

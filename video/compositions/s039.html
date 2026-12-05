@@ -1,0 +1,31 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #d9dad5; overflow: hidden; }
+    #s039-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.3) 100%); }
+    #s039-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s039-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s039-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s039-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s039-cam, #s039-camb { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s039" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s039-w" class="abs" style="inset:0">
+    <div class="abs" id="s039-bg" style="inset:-60px;background:radial-gradient(ellipse 75% 80% at 50% 42%, #eceee9 0%, #d9dad5 65%, #b8bbb8 100%);"></div><div class="abs" id="s039-camb" style="inset:0"><div class="abs" id="s039-cam" style="inset:0"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><g><rect x="520" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="524" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="640" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="644" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="760" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="764" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="880" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="884" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="1000" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="1004" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="1120" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="1124" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="1240" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="1244" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><g><rect x="1360" y="380" width="54" height="300" rx="27" fill="#eef1f4" stroke="#16181b" stroke-width="6"/><rect x="1364" y="560" width="46" height="116" rx="22" fill="#9ca3aa"/></g><rect x="480" y="640" width="980" height="40" fill="#7c8288" stroke="#16181b" stroke-width="5"/><rect x="480" y="680" width="980" height="16" fill="#16181b"/><text id="s039-q" x="1560" y="560" font-family="Libre Baskerville" font-weight="700" font-size="220" fill="#b3242c" opacity="0">?</text></svg></div></div><div class="abs chiado" style="opacity:0.2"></div>
+    <div id="s039-vig"></div>
+    
+    </div>
+    <div id="s039-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.000;
+    tl.fromTo("#s039-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s039-camb", { scale: 1.0, x: 30, y: 0 }, { scale: 1.07, x: -10, y: -6, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s039-q", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 2.14);
+    window.__timelines["s039"] = tl;
+  </script>
+</template>

@@ -1,0 +1,40 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2a3036; overflow: hidden; }
+    #s006-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.42) 100%); }
+    #s006-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s006-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s006-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s006-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    
+  </style>
+  <div id="root" data-composition-id="s006" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s006-w" class="abs" style="inset:0">
+    <div class="abs" id="s006-cam" style="inset:0;transform-origin:960px 540px;"><img src="assets/img/topo_98bbc330.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><g id="s006-s0" opacity="0"><circle class="pf0" cx="648" cy="325" r="36" fill="#dff3ff" opacity="0.0"/><circle class="pf0" cx="682" cy="303" r="45" fill="#dff3ff" opacity="0.0"/><circle class="pf0" cx="716" cy="281" r="54" fill="#dff3ff" opacity="0.0"/><circle class="pf0" cx="750" cy="325" r="63" fill="#dff3ff" opacity="0.0"/><circle class="pf0" cx="784" cy="303" r="72" fill="#dff3ff" opacity="0.0"/><circle class="pf0" cx="818" cy="281" r="81" fill="#dff3ff" opacity="0.0"/><circle class="pf0" cx="852" cy="325" r="90" fill="#dff3ff" opacity="0.0"/><circle cx="608" cy="335" r="12" fill="#f4f3ef" stroke="#16181b" stroke-width="4"/></g><g id="s006-s1" opacity="0"><circle class="pf1" cx="1324" cy="802" r="36" fill="#dff3ff" opacity="0.0"/><circle class="pf1" cx="1358" cy="780" r="45" fill="#dff3ff" opacity="0.0"/><circle class="pf1" cx="1392" cy="758" r="54" fill="#dff3ff" opacity="0.0"/><circle class="pf1" cx="1426" cy="802" r="63" fill="#dff3ff" opacity="0.0"/><circle class="pf1" cx="1460" cy="780" r="72" fill="#dff3ff" opacity="0.0"/><circle class="pf1" cx="1494" cy="758" r="81" fill="#dff3ff" opacity="0.0"/><circle class="pf1" cx="1528" cy="802" r="90" fill="#dff3ff" opacity="0.0"/><circle cx="1284" cy="812" r="12" fill="#f4f3ef" stroke="#16181b" stroke-width="4"/></g></svg></div><div class="abs chiado" style="opacity:0.12"></div>
+    <div id="s006-vig"></div>
+    <div class="banda"></div><div class="rot" id="s006-rot" style="font-size:170px;color:#ecebe6;text-shadow:0 2px 26px rgba(15,18,22,0.9), 0 0 2px rgba(15,18,22,0.6);">42</div>
+    </div>
+    <div id="s006-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 8.840;
+    tl.fromTo("#s006-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.set("#s006-cam", {"scale": 1.0, "x": 0, "y": 0}, 0);
+    tl.to("#s006-cam", { ...{"scale": 1.06, "x": -20, "y": 0}, duration: 7.48, ease: "sine.inOut" }, 0.00);
+    tl.to("#s006-cam", { ...{"scale": 1.1, "x": -30, "y": -6}, duration: 1.36, ease: "sine.inOut" }, 7.48);
+    tl.fromTo("#s006-s0", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 0.30);
+    tl.fromTo("#s006-cam .pf0", { opacity: 0, x: -30 }, { opacity: 0.38, x: 60, duration: 3.2, stagger: 0.3, ease: "sine.out" }, 0.50);
+    tl.fromTo("#s006-s1", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 0.80);
+    tl.fromTo("#s006-cam .pf1", { opacity: 0, x: -30 }, { opacity: 0.38, x: 60, duration: 3.2, stagger: 0.3, ease: "sine.out" }, 1.00);
+    tl.fromTo("#s006-rot", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.84);
+    tl.fromTo("#s006-w .banda", { opacity: 0 }, { opacity: 1, duration: 0.7 }, 0.84);
+    tl.to("#s006-rot", { opacity: 0, duration: 0.5 }, 7.78);
+    tl.to("#s006-w .banda", { opacity: 0, duration: 0.5 }, 7.78);
+    window.__timelines["s006"] = tl;
+  </script>
+</template>

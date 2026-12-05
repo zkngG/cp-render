@@ -1,0 +1,33 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #343b43; overflow: hidden; }
+    #s085-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s085-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s085-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s085-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s085-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s085-cam, #s085-camb { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s085" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s085-w" class="abs" style="inset:0">
+    <div class="abs" id="s085-mesa" style="inset:-80px;background:#343b43;background-image:radial-gradient(ellipse 65% 70% at 46% 40%, rgba(222,230,236,0.34), rgba(0,0,0,0) 70%);"><div class="abs chiado"></div></div><div class="abs" id="s085-camb" style="inset:0"><div class="abs" id="s085-cam" style="inset:0"><div class="abs" style="left:560px;top:220px;width:800px;height:600px;background:#a59f8c;box-shadow:0 26px 60px rgba(0,0,0,0.5);"></div><div class="abs" style="left:610px;top:260px;width:700px;height:520px;background:#e4e3dd;padding:50px;"><div style="height:10px;background:#a2a8ae;margin-top:28px;width:90%;"></div><div style="height:10px;background:#a2a8ae;margin-top:28px;width:84%;"></div><div style="height:10px;background:#a2a8ae;margin-top:28px;width:92%;"></div><div style="height:10px;background:#a2a8ae;margin-top:28px;width:70%;"></div><div style="height:10px;background:#a2a8ae;margin-top:28px;width:88%;"></div></div><div class="abs" id="s085-cp" style="left:560px;top:220px;width:800px;height:600px;transform-origin:0 50%;transform-style:preserve-3d;"><div class="abs" style="inset:0;background:#b3ad99;border:3px solid #8a846f;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:&quot;Libre Baskerville&quot;,serif;font-weight:700;color:#3a3a33;"><div style="font-size:54px;">ST. LOUIS</div><div style="font-size:44px;margin-top:14px;">1953</div><div style="margin-top:40px;border:4px solid #3a3a33;padding:10px 26px;font-size:30px;">FILED</div></div><div class="abs" style="inset:0;background:#a8a28d;border:3px solid #8a846f;backface-visibility:hidden;transform:rotateY(180deg);"></div></div></div></div>
+    <div id="s085-vig"></div>
+    
+    </div>
+    <div id="s085-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.280;
+    tl.fromTo("#s085-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s085-camb", { scale: 1.0, x: 0, y: 0 }, { scale: 1.05, x: 0, y: -10, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s085-mesa", { x: 0 }, { x: -30, duration: D, ease: "none" }, 0);
+    tl.set("#s085-cp", { rotationY: -160, transformPerspective: 1800 }, 0);
+    tl.to("#s085-cp", { rotationY: 0, duration: 1.1, ease: "power2.inOut" }, 3.12);
+    window.__timelines["s085"] = tl;
+  </script>
+</template>

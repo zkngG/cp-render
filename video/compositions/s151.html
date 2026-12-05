@@ -1,0 +1,34 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2b3139; overflow: hidden; }
+    #s151-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s151-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s151-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s151-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s151-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s151-cam, #s151-camb { transform-origin: 50% 45%; }
+  </style>
+  <div id="root" data-composition-id="s151" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s151-w" class="abs" style="inset:0">
+    <div class="abs" id="s151-mesa" style="inset:-80px;background:#2b3139;background-image:radial-gradient(ellipse 65% 70% at 46% 42%, rgba(222,230,236,0.34), rgba(0,0,0,0) 70%);"><div class="abs chiado"></div></div><div class="abs" id="s151-camb" style="inset:0"><div class="abs" id="s151-cam" style="inset:0"><div class="abs" id="s151-f" style="left:340px;top:360px;width:1240px;padding:64px 80px 80px 80px;background:#e4e3dd;box-shadow:0 30px 70px rgba(0,0,0,0.5);transform:rotate(-1.6deg);"><div class="abs chiado" style="opacity:0.10"></div><div style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:700;font-size:38px;color:#2f353b;border-bottom:3px solid rgba(40,46,52,0.35);padding-bottom:18px;margin-bottom:26px;">Comité · 1997</div><div id="s151-ln0" style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:400;font-size:46px;line-height:1.42;color:#16181b;margin-bottom:6px;">¿Fue ético probar sin avisar al público?</div><div id="s151-ln1" style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:400;font-size:46px;line-height:1.42;color:#16181b;margin-bottom:6px;"><span id="s151-a" style="position:relative;display:inline-block;">El comité no lo evaluó.<span class="mk" style="position:absolute;left:-2px;right:-2px;bottom:-4px;height:6px;background:#b3242c;transform-origin:0 50%;transform:scaleX(0)"></span></span></div><div id="s151-ln2" style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:400;font-size:46px;line-height:1.42;color:#16181b;margin-bottom:6px;"><span id="s151-b" style="position:relative;display:inline-block;">La pregunta es importante.<span class="mk" style="position:absolute;left:-2px;right:-2px;bottom:-4px;height:6px;background:#b3242c;transform-origin:0 50%;transform:scaleX(0)"></span></span></div></div></div></div>
+    <div id="s151-vig"></div>
+    
+    </div>
+    <div id="s151-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.660;
+    tl.fromTo("#s151-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s151-camb", { scale: 1.0, x: 0, y: 0 }, { scale: 1.06, x: 0, y: -10, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s151-mesa", { x: 0 }, { x: -30, duration: D, ease: "none" }, 0);
+    tl.fromTo("#s151-a .mk", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 3.46);
+    tl.fromTo("#s151-b .mk", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 5.46);
+    
+    window.__timelines["s151"] = tl;
+  </script>
+</template>

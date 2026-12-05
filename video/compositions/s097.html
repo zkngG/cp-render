@@ -1,0 +1,33 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2a3036; overflow: hidden; }
+    #s097-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.42) 100%); }
+    #s097-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s097-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s097-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s097-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    
+  </style>
+  <div id="root" data-composition-id="s097" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s097-w" class="abs" style="inset:0">
+    <div class="abs" id="s097-cam" style="inset:0;transform-origin:348px 555px;"><img src="assets/img/topo_b649d258.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><circle cx="348" cy="555" r="14" fill="#f4f3ef" stroke="#16181b" stroke-width="5"/><ellipse class="pl" cx="408" cy="545" rx="50" ry="24" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="478" cy="531" rx="72" ry="33" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="548" cy="517" rx="94" ry="42" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="618" cy="503" rx="116" ry="51" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="688" cy="489" rx="138" ry="60" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="758" cy="475" rx="160" ry="69" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="828" cy="461" rx="182" ry="78" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="898" cy="447" rx="204" ry="87" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="968" cy="433" rx="226" ry="96" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="1038" cy="419" rx="248" ry="105" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="1108" cy="405" rx="270" ry="114" fill="#dff3ff" opacity="0"/><ellipse class="pl" cx="1178" cy="391" rx="292" ry="123" fill="#dff3ff" opacity="0"/><g transform="translate(1620 220)"><circle r="90" fill="#f0f0ec" stroke="#16181b" stroke-width="8"/><line id="s097-mn" x1="0" y1="0" x2="0" y2="-70" stroke="#16181b" stroke-width="8" stroke-linecap="round"/><circle r="8" fill="#16181b"/></g></svg></div><div class="abs chiado" style="opacity:0.12"></div>
+    <div id="s097-vig"></div>
+    
+    </div>
+    <div id="s097-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 8.000;
+    tl.fromTo("#s097-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.set("#s097-cam", {"scale": 1.0, "x": 0, "y": 0}, 0);
+    tl.to("#s097-cam", { ...{"scale": 1.08, "x": -30, "y": 0}, duration: 8.00, ease: "sine.inOut" }, 0.00);
+    tl.fromTo("#s097-cam .pl", { opacity: 0 }, { opacity: 0.45, duration: 1.2, stagger: 0.35, ease: "sine.out" }, 0.4);
+    tl.fromTo("#s097-mn", { rotation: 0, svgOrigin: "0 0" }, { rotation: 360, duration: 4.54, ease: "none" }, 2.96);
+    window.__timelines["s097"] = tl;
+  </script>
+</template>

@@ -1,0 +1,33 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #d9dad5; overflow: hidden; }
+    #s075-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.3) 100%); }
+    #s075-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s075-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s075-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s075-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s075-cam, #s075-camb { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s075" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s075-w" class="abs" style="inset:0">
+    <div class="abs" id="s075-bg" style="inset:-60px;background:radial-gradient(ellipse 75% 80% at 50% 42%, #eceee9 0%, #d9dad5 65%, #b8bbb8 100%);"></div><div class="abs" id="s075-camb" style="inset:0"><div class="abs" id="s075-cam" style="inset:0"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><circle cx="960" cy="520" r="300" fill="#c9ccd0" stroke="#16181b" stroke-width="6"/><path id="s075-fa" d="M960 520 L960 220 A300 300 0 1 1 660 520 Z" fill="#16181b" opacity="0"/></svg></div></div><div class="abs chiado" style="opacity:0.2"></div>
+    <div id="s075-vig"></div>
+    <div class="rot" id="s075-rot" style="font-size:48px;color:#ecebe6;text-shadow:0 2px 26px rgba(15,18,22,0.9), 0 0 2px rgba(15,18,22,0.6);background: rgba(15,18,22,0.92); padding-top: 14px; padding-bottom: 18px; padding-right: 30px;padding-left: 30px;">3 de cada 4</div>
+    </div>
+    <div id="s075-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.720;
+    tl.fromTo("#s075-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s075-camb", { scale: 1.06, x: 0, y: 0 }, { scale: 1.0, x: 0, y: 0, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s075-fa", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0.58);
+    tl.fromTo("#s075-rot", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.78);
+    tl.to("#s075-rot", { opacity: 0, duration: 0.5 }, 3.38);
+    window.__timelines["s075"] = tl;
+  </script>
+</template>

@@ -1,0 +1,32 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #d9dad5; overflow: hidden; }
+    #s143-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.3) 100%); }
+    #s143-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s143-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s143-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s143-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s143-cam, #s143-camb { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s143" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s143-w" class="abs" style="inset:0">
+    <div class="abs" id="s143-bg" style="inset:-60px;background:radial-gradient(ellipse 75% 80% at 50% 42%, #eceee9 0%, #d9dad5 65%, #b8bbb8 100%);"></div><div class="abs" id="s143-camb" style="inset:0"><div class="abs" id="s143-cam" style="inset:0"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><g transform="translate(700 540) scale(2.2)"><path d="M-20 -150 L-20 -60 M20 -150 L20 -60" stroke="#16181b" stroke-width="6" fill="none"/><path d="M-24 -70 C-90 -90 -150 -20 -150 80 C-150 150 -110 170 -60 150 C-30 140 -24 100 -24 60 Z" fill="#e6e7e3" stroke="#16181b" stroke-width="4"/><path d="M24 -70 C90 -90 150 -20 150 80 C150 150 110 170 60 150 C30 140 24 100 24 60 Z" fill="#e6e7e3" stroke="#16181b" stroke-width="4"/></g><circle cx="1360" cy="520" r="250" fill="#eef0ec" stroke="#16181b" stroke-width="6"/><line x1="900" y1="620" x2="1130" y2="580" stroke="#16181b" stroke-width="3" stroke-dasharray="10 8"/><circle cx="760" cy="640" r="28" fill="none" stroke="#16181b" stroke-width="4"/><path id="s143-mf" d="M1250 520 C1250 420 1340 390 1400 420 C1480 450 1500 540 1450 600 C1400 660 1280 640 1250 520 Z" fill="#c9ccd0" stroke="#16181b" stroke-width="5"/><circle cx="1370" cy="520" r="20" fill="#16181b"/><text id="s143-q" x="1600" y="470" font-family="Libre Baskerville" font-weight="700" font-size="160" fill="#b3242c" opacity="0">?</text></svg></div></div><div class="abs chiado" style="opacity:0.2"></div>
+    <div id="s143-vig"></div>
+    
+    </div>
+    <div id="s143-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 9.940;
+    tl.fromTo("#s143-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s143-camb", { scale: 1.0, x: 0, y: 0 }, { scale: 1.05, x: -20, y: 0, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s143-mf", { scale: 0.85, transformOrigin: "50% 50%" }, { scale: 1.08, duration: 1.4, yoyo: true, repeat: 4, ease: "sine.inOut" }, 0.4);
+    tl.fromTo("#s143-q", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 7.74);
+    window.__timelines["s143"] = tl;
+  </script>
+</template>

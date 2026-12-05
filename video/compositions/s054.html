@@ -1,0 +1,32 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #353c44; overflow: hidden; }
+    #s054-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s054-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s054-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s054-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s054-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s054-cam, #s054-camb { transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="s054" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s054-w" class="abs" style="inset:0">
+    <div class="abs" id="s054-mesa" style="inset:-80px;background:#353c44;background-image:radial-gradient(ellipse 65% 70% at 46% 40%, rgba(222,230,236,0.34), rgba(0,0,0,0) 70%);"><div class="abs chiado"></div></div><div class="abs" id="s054-camb" style="inset:0"><div class="abs" id="s054-cam" style="inset:0"><div class="abs" id="s054-ct" style="left:600px;top:150px;width:720px;height:760px;background:#e4e3dd;box-shadow:0 28px 60px rgba(0,0,0,0.5);transform:rotate(-1.5deg);padding:70px 70px;"><svg viewBox="0 0 120 120" style="width:120px;height:120px;display:block;margin:0 auto 40px;"><circle cx="60" cy="60" r="54" fill="none" stroke="#2f353b" stroke-width="5"/><circle cx="60" cy="60" r="40" fill="none" stroke="#2f353b" stroke-width="2"/><path d="M60 26 L68 52 L95 52 L73 68 L81 94 L60 78 L39 94 L47 68 L25 52 L52 52 Z" fill="#2f353b"/></svg><div style="height:10px;background:#a2a8ae;margin-top:30px;width:92%;"></div><div style="height:10px;background:#a2a8ae;margin-top:30px;width:86%;"></div><div style="height:10px;background:#a2a8ae;margin-top:30px;width:95%;"></div><div style="height:10px;background:#a2a8ae;margin-top:30px;width:78%;"></div><div style="height:10px;background:#a2a8ae;margin-top:30px;width:90%;"></div><div style="height:10px;background:#a2a8ae;margin-top:30px;width:64%;"></div><div style="height:10px;background:#a2a8ae;margin-top:30px;width:88%;"></div></div><div class="abs" style="left:1360px;top:760px;width:340px;height:16px;background:#2b3036;transform:rotate(-24deg);box-shadow:0 8px 14px rgba(0,0,0,0.4);"></div><div class="abs" id="s054-luz" style="inset:0;background:linear-gradient(115deg, rgba(240,245,250,0.18) 0%, rgba(240,245,250,0) 45%);"></div></div></div>
+    <div id="s054-vig"></div>
+    
+    </div>
+    <div id="s054-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.800;
+    tl.fromTo("#s054-negro", { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power2.out" }, 0);
+    tl.fromTo("#s054-camb", { scale: 1.0, x: 0, y: 20 }, { scale: 1.08, x: 0, y: -20, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s054-mesa", { x: 0 }, { x: -30, duration: D, ease: "none" }, 0);
+    
+    window.__timelines["s054"] = tl;
+  </script>
+</template>

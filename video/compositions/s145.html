@@ -1,0 +1,35 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2b3139; overflow: hidden; }
+    #s145-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.4) 100%); }
+    #s145-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s145-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s145-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s145-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    #s145-cam, #s145-camb { transform-origin: 50% 45%; }
+  </style>
+  <div id="root" data-composition-id="s145" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s145-w" class="abs" style="inset:0">
+    <div class="abs" id="s145-mesa" style="inset:-80px;background:#2b3139;background-image:radial-gradient(ellipse 65% 70% at 46% 42%, rgba(222,230,236,0.34), rgba(0,0,0,0) 70%);"><div class="abs chiado"></div></div><div class="abs" id="s145-camb" style="inset:0"><div class="abs" id="s145-cam" style="inset:0"><div class="abs" id="s145-f" style="left:230px;top:360px;width:1460px;padding:64px 80px 80px 80px;background:#e4e3dd;box-shadow:0 30px 70px rgba(0,0,0,0.5);transform:rotate(-1.6deg);"><div class="abs chiado" style="opacity:0.10"></div><div style="font-family:&quot;Libre Baskerville&quot;,serif;font-weight:700;font-size:38px;color:#2f353b;border-bottom:3px solid rgba(40,46,52,0.35);padding-bottom:18px;margin-bottom:26px;">National Research Council · 1997</div><div id="s145-ln0" style="font-family:&quot;Source Sans 3&quot;,sans-serif;font-weight:400;font-size:42px;line-height:1.42;color:#16181b;margin-bottom:6px;">The tests <span id="s145-a" style="position:relative;display:inline-block;">should not have caused noncancer health effects<span class="mk" style="position:absolute;left:-2px;right:-2px;bottom:-4px;height:6px;background:#b3242c;transform-origin:0 50%;transform:scaleX(0)"></span></span>.</div><div id="s145-ln1" style="font-family:&quot;Source Sans 3&quot;,sans-serif;font-weight:400;font-size:42px;line-height:1.42;color:#16181b;margin-bottom:6px;">The cancer risk, if any, is <span id="s145-b" style="position:relative;display:inline-block;">very low<span class="mk" style="position:absolute;left:-2px;right:-2px;bottom:-4px;height:6px;background:#b3242c;transform-origin:0 50%;transform:scaleX(0)"></span></span>.</div><div id="s145-ln2" style="font-family:&quot;Source Sans 3&quot;,sans-serif;font-weight:400;font-size:42px;line-height:1.42;color:#16181b;margin-bottom:6px;">The subcommittee recommends <span id="s145-c" style="position:relative;display:inline-block;">follow-up<span class="mk" style="position:absolute;left:-2px;right:-2px;bottom:-4px;height:6px;background:#b3242c;transform-origin:0 50%;transform:scaleX(0)"></span></span> studies.</div></div></div></div>
+    <div id="s145-vig"></div>
+    
+    </div>
+    <div id="s145-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 10.220;
+    tl.fromTo("#s145-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.fromTo("#s145-camb", { scale: 1.0, x: 0, y: 0 }, { scale: 1.06, x: 0, y: -20, duration: D, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s145-mesa", { x: 0 }, { x: -30, duration: D, ease: "none" }, 0);
+    tl.fromTo("#s145-a .mk", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 1.54);
+    tl.fromTo("#s145-b .mk", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 6.86);
+    tl.fromTo("#s145-c .mk", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut" }, 9.10);
+    
+    window.__timelines["s145"] = tl;
+  </script>
+</template>

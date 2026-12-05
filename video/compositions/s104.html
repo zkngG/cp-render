@@ -1,0 +1,35 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/SourceSans3-latin.woff2") format("woff2"); font-weight: 200 900; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-400.woff2") format("woff2"); font-weight: 400; } @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/LibreBaskerville-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; background: #2a3036; overflow: hidden; }
+    #s104-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(15,18,22,0) 58%, rgba(15,18,22,0.42) 100%); }
+    #s104-negro { position: absolute; inset: 0; background: #0f1216; pointer-events: none; }
+    #s104-w .rot { position: absolute; left: 192px; bottom: 130px; max-width: 1500px; font-family: "Libre Baskerville", serif; font-weight: 700; line-height: 1.12; white-space: nowrap; }
+    #s104-w .banda-c { height: 280px !important; background: linear-gradient(to top, rgba(228,227,221,0.88) 0%, rgba(228,227,221,0.6) 45%, rgba(228,227,221,0)) !important; }
+    #s104-w .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 420px; background: linear-gradient(to top, rgba(15,18,22,0.66), rgba(15,18,22,0)); pointer-events: none; }
+    .abs { position: absolute; }
+    .chiado { inset: 0; opacity: 0.16; mix-blend-mode: overlay; pointer-events: none; background-size: 180px 180px;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    
+  </style>
+  <div id="root" data-composition-id="s104" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="s104-w" class="abs" style="inset:0">
+    <div class="abs" id="s104-cam" style="inset:0;transform-origin:1200px 540px;"><img src="assets/img/topo_81be74db.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;"><svg class="abs" viewBox="0 0 1920 1080" style="inset:0;width:100%;height:100%;overflow:visible"><rect x="1354" y="288" width="96" height="86" fill="none" stroke="#b3242c" stroke-width="8"/><circle id="s104-d0" cx="571" cy="423" r="16" fill="#f4f3ef" stroke="#16181b" stroke-width="6" opacity="0"/><circle id="s104-d1" cx="1078" cy="781" r="16" fill="#f4f3ef" stroke="#16181b" stroke-width="6" opacity="0"/><path id="s104-rg" d="M1078 781 L1404 334" stroke="#16181b" stroke-width="8" fill="none" stroke-dasharray="553" stroke-dashoffset="553" style="paint-order:stroke"/><line class="tk" x1="1064" y1="770" x2="1093" y2="791" stroke="#16181b" stroke-width="6" opacity="0"/><line class="tk" x1="1129" y1="681" x2="1158" y2="702" stroke="#16181b" stroke-width="6" opacity="0"/><line class="tk" x1="1194" y1="591" x2="1223" y2="613" stroke="#16181b" stroke-width="6" opacity="0"/><line class="tk" x1="1259" y1="502" x2="1288" y2="523" stroke="#16181b" stroke-width="6" opacity="0"/><line class="tk" x1="1324" y1="412" x2="1353" y2="434" stroke="#16181b" stroke-width="6" opacity="0"/><line class="tk" x1="1389" y1="323" x2="1418" y2="344" stroke="#16181b" stroke-width="6" opacity="0"/></svg></div><div class="abs chiado" style="opacity:0.12"></div>
+    <div id="s104-vig"></div>
+    
+    </div>
+    <div id="s104-negro"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 10.080;
+    tl.fromTo("#s104-negro", { opacity: 0 }, { opacity: 0, duration: 0.01, ease: "power2.out" }, 0);
+    tl.set("#s104-cam", {"scale": 1.0, "x": 0, "y": 0}, 0);
+    tl.to("#s104-cam", { ...{"scale": 1.06, "x": 0, "y": 0}, duration: 10.08, ease: "sine.inOut" }, 0.00);
+    tl.fromTo("#s104-d0", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 4.84);
+    tl.fromTo("#s104-d1", { opacity: 0, y: 0 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 5.36);
+    tl.fromTo("#s104-rg", { strokeDashoffset: 553 }, { strokeDashoffset: 0, duration: 1.20, ease: "power2.inOut" }, 6.68);
+    tl.fromTo("#s104-cam .tk", { opacity: 0 }, { opacity: 1, duration: 0.15, stagger: 0.2 }, 6.68);
+    window.__timelines["s104"] = tl;
+  </script>
+</template>
